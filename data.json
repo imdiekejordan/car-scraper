@@ -1,53 +1,53 @@
 {
-  "lastUpdated": "2026-12-07T10:14:25.521Z",
+  "lastUpdated": "2026-12-07T23:51:22.874Z",
   "items": [
     {
       "url": "https://www.k-bid.com/auction/62482/item/3",
       "itemName": "Error: Could not fetch",
       "currentPrice": "N/A",
-      "timestamp": "2026-12-07T10:14:31.757Z",
+      "timestamp": "2026-12-07T23:51:29.212Z",
       "error": "Request failed with status code 403"
     },
     {
       "url": "https://www.k-bid.com/auction/62482/item/4",
       "itemName": "Error: Could not fetch",
       "currentPrice": "N/A",
-      "timestamp": "2026-12-07T10:14:39.834Z",
+      "timestamp": "2026-12-07T23:51:37.297Z",
       "error": "Request failed with status code 403"
     },
     {
       "url": "https://www.k-bid.com/auction/62483/item/3",
       "itemName": "Error: Could not fetch",
       "currentPrice": "N/A",
-      "timestamp": "2026-12-07T10:14:47.907Z",
+      "timestamp": "2026-12-07T23:51:45.383Z",
       "error": "Request failed with status code 403"
     },
     {
       "url": "https://www.k-bid.com/auction/62483/item/4",
       "itemName": "Error: Could not fetch",
       "currentPrice": "N/A",
-      "timestamp": "2026-12-07T10:14:55.983Z",
+      "timestamp": "2026-12-07T23:51:53.468Z",
       "error": "Request failed with status code 403"
     },
     {
       "url": "https://www.k-bid.com/auction/62603/item/14",
       "itemName": "Error: Could not fetch",
       "currentPrice": "N/A",
-      "timestamp": "2026-12-07T10:15:04.064Z",
+      "timestamp": "2026-12-07T23:52:01.554Z",
       "error": "Request failed with status code 403"
     },
     {
       "url": "https://www.k-bid.com/auction/62603/item/18",
       "itemName": "Error: Could not fetch",
       "currentPrice": "N/A",
-      "timestamp": "2026-12-07T10:15:12.138Z",
+      "timestamp": "2026-12-07T23:52:09.639Z",
       "error": "Request failed with status code 403"
     },
     {
       "url": "https://www.k-bid.com/auction/62603/item/2",
       "itemName": "Error: Could not fetch",
       "currentPrice": "N/A",
-      "timestamp": "2026-12-07T10:15:20.212Z",
+      "timestamp": "2026-12-07T23:52:17.724Z",
       "error": "Request failed with status code 403"
     }
   ]
